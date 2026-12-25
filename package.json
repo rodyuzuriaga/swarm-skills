@@ -1,0 +1,51 @@
+{
+  "name": "swarm-skills",
+  "version": "0.1.0",
+  "description": "High-engineering agent skills for multi-agent swarms, Rust/Tauri desktop apps, high-throughput I/O, Playwright E2E, UI craft, and skill security auditing, with a zero-dependency multi-agent CLI.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "swarm-skills": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "swarm-skills",
+    "agent-skills",
+    "multi-agent",
+    "claude-code",
+    "cursor",
+    "codex",
+    "antigravity",
+    "gemini-cli",
+    "rust",
+    "tauri",
+    "playwright",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "doctor": "node ./dist/cli.js doctor"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
